@@ -1,0 +1,47 @@
+{
+  "scenario": "steady",
+  "config": {
+    "users": 50,
+    "uploads_per_user": 4,
+    "workers": 2,
+    "global_cap": 2,
+    "per_user_running": 4,
+    "max_queue": 60,
+    "job_seconds": 0.5
+  },
+  "submitted": 200,
+  "accepted": 70,
+  "rejected": {
+    "queue_full": 130
+  },
+  "final_states": {
+    "COMPLETED": 70
+  },
+  "lost_tasks": 0,
+  "upload_phase_seconds": 3.29,
+  "accept_rate_per_second": 21.3,
+  "upload_latency_ms": {
+    "p50": 562.7,
+    "p95": 633.0
+  },
+  "total_seconds": 18.77,
+  "throughput_tasks_per_second": 3.73,
+  "ideal_throughput_tasks_per_second": 4.0,
+  "end_to_end_latency_seconds": {
+    "p50": 8.63,
+    "p95": 15.685,
+    "max": 15.985
+  },
+  "avg_queue_wait_seconds": 8.051,
+  "avg_processing_seconds": 0.509,
+  "peak_queue_depth": 60,
+  "peak_processing": 2,
+  "peak_spool_mb": 0.7,
+  "peak_worker_rss_mb_total": 46.8,
+  "peak_driver_rss_mb": 30.1,
+  "cpu_seconds_workers": 0.44,
+  "cpu_seconds_intake_driver": 2.39,
+  "retries": 0,
+  "breaker_trips": 0,
+  "spool_files_left": 0
+}

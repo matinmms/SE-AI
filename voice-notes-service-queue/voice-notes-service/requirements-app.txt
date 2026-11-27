@@ -1,0 +1,5 @@
+# Extra dependencies of the queue service (install together with requirements.txt and constraints.txt).
+# NOTE: versions were chosen from knowledge, NOT verified against a package index in the build sandbox (offline).
+fastapi==0.115.12
+uvicorn==0.34.0
+python-multipart==0.0.20

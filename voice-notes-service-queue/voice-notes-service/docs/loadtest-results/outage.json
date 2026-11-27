@@ -1,0 +1,52 @@
+{
+  "scenario": "outage",
+  "config": {
+    "users": 10,
+    "uploads_per_user": 3,
+    "workers": 4,
+    "global_cap": 4,
+    "per_user_running": 4,
+    "max_queue": 1000,
+    "job_seconds": 0.3
+  },
+  "submitted": 30,
+  "accepted": 30,
+  "rejected": {},
+  "final_states": {
+    "COMPLETED": 30
+  },
+  "lost_tasks": 0,
+  "upload_phase_seconds": 1.04,
+  "accept_rate_per_second": 28.9,
+  "upload_latency_ms": {
+    "p50": 504.5,
+    "p95": 588.3
+  },
+  "total_seconds": 12.4,
+  "throughput_tasks_per_second": 2.42,
+  "ideal_throughput_tasks_per_second": 13.33,
+  "end_to_end_latency_seconds": {
+    "p50": 10.575,
+    "p95": 11.124,
+    "max": 11.309
+  },
+  "avg_queue_wait_seconds": 8.023,
+  "avg_processing_seconds": 0.308,
+  "peak_queue_depth": 30,
+  "peak_processing": 4,
+  "peak_spool_mb": 0.3,
+  "peak_worker_rss_mb_total": 93.8,
+  "peak_driver_rss_mb": 27.6,
+  "cpu_seconds_workers": 0.58,
+  "cpu_seconds_intake_driver": 0.65,
+  "retries": 7.0,
+  "breaker_trips": 6.0,
+  "spool_files_left": 0,
+  "during_outage": {
+    "tasks_by_state": {
+      "QUEUED": 25,
+      "RETRYING": 5
+    },
+    "breaker": "open"
+  }
+}
