@@ -1,4 +1,0 @@
--r requirements-app.txt
-httpx==0.28.1        # required by fastapi.testclient (already pinned in constraints.txt)
-locust==2.32.5
-pytest==8.3.4        # optional: the tests are plain unittest and also run with `python -m unittest`
